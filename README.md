@@ -230,3 +230,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 229 | Majority Element II | [Solution](Solution/0229-majority-element-ii.py) |
 | 230 | Kth Smallest Element in a BST | [Solution](Solution/0230-kth-smallest-element-in-a-bst.py) |
 | 231 | Power of Two | [Solution](Solution/0231-power-of-two.py) |
+| 232 | Implement Queue using Stacks | [Solution](Solution/0232-implement-queue-using-stacks.py) |
