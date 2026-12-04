@@ -235,3 +235,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 234 | Palindrome Linked List | [Solution](Solution/0234-palindrome-linked-list.py) |
 | 235 | Lowest Common Ancestor of a Binary Search Tree | [Solution](Solution/0235-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 236 | Lowest Common Ancestor of a Binary Tree | [Solution](Solution/0236-lowest-common-ancestor-of-a-binary-tree.py) |
+| 237 | Delete Node in a Linked List | [Solution](Solution/0237-delete-node-in-a-linked-list.py) |
