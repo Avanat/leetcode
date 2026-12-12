@@ -241,3 +241,6 @@ My solutions to LeetCode problems, implemented in Python.
 | 240 | Search a 2D Matrix II | [Solution](Solution/0240-search-a-2d-matrix-ii.py) |
 | 241 | Different Ways to Add Parentheses | [Solution](Solution/0241-different-ways-to-add-parentheses.py) |
 | 242 | Valid Anagram | [Solution](Solution/0242-valid-anagram.py) |
+| 257 | Binary Tree Paths | [Solution](Solution/0257-binary-tree-paths.py) |
+| 258 | Add Digits | [Solution](Solution/0258-add-digits.py) |
+| 260 | Single Number III | [Solution](Solution/0260-single-number-iii.py) |
