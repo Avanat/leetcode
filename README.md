@@ -244,3 +244,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 257 | Binary Tree Paths | [Solution](Solution/0257-binary-tree-paths.py) |
 | 258 | Add Digits | [Solution](Solution/0258-add-digits.py) |
 | 260 | Single Number III | [Solution](Solution/0260-single-number-iii.py) |
+| 262 | Trips and Users | [Solution](Solution/0262-trips-and-users.sql) |
