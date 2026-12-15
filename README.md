@@ -246,3 +246,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 260 | Single Number III | [Solution](Solution/0260-single-number-iii.py) |
 | 262 | Trips and Users | [Solution](Solution/0262-trips-and-users.sql) |
 | 263 | Ugly Number | [Solution](Solution/0263-ugly-number.py) |
+| 264 | Ugly Number II | [Solution](Solution/0264-ugly-number-ii.py) |
