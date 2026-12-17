@@ -247,3 +247,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 262 | Trips and Users | [Solution](Solution/0262-trips-and-users.sql) |
 | 263 | Ugly Number | [Solution](Solution/0263-ugly-number.py) |
 | 264 | Ugly Number II | [Solution](Solution/0264-ugly-number-ii.py) |
+| 268 | Missing Number | [Solution](Solution/0268-missing-number.py) |
