@@ -250,3 +250,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 268 | Missing Number | [Solution](Solution/0268-missing-number.py) |
 | 273 | Integer to English Words | [Solution](Solution/0273-integer-to-english-words.py) |
 | 274 | H-Index | [Solution](Solution/0274-h-index.py) |
+| 275 | H-Index II | [Solution](Solution/0275-h-index-ii.py) |
