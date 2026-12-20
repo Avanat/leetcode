@@ -251,3 +251,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 273 | Integer to English Words | [Solution](Solution/0273-integer-to-english-words.py) |
 | 274 | H-Index | [Solution](Solution/0274-h-index.py) |
 | 275 | H-Index II | [Solution](Solution/0275-h-index-ii.py) |
+| 278 | First Bad Version | [Solution](Solution/0278-first-bad-version.py) |
