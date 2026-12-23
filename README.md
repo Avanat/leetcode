@@ -254,3 +254,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 278 | First Bad Version | [Solution](Solution/0278-first-bad-version.py) |
 | 279 | Perfect Squares | [Solution](Solution/0279-perfect-squares.py) |
 | 282 | Expression Add Operators | [Solution](Solution/0282-expression-add-operators.py) |
+| 283 | Move Zeroes | [Solution](Solution/0283-move-zeroes.py) |
