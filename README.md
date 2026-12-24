@@ -255,3 +255,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 279 | Perfect Squares | [Solution](Solution/0279-perfect-squares.py) |
 | 282 | Expression Add Operators | [Solution](Solution/0282-expression-add-operators.py) |
 | 283 | Move Zeroes | [Solution](Solution/0283-move-zeroes.py) |
+| 284 | Peeking Iterator | [Solution](Solution/0284-peeking-iterator.py) |
