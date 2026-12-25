@@ -256,3 +256,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 282 | Expression Add Operators | [Solution](Solution/0282-expression-add-operators.py) |
 | 283 | Move Zeroes | [Solution](Solution/0283-move-zeroes.py) |
 | 284 | Peeking Iterator | [Solution](Solution/0284-peeking-iterator.py) |
+| 287 | Find the Duplicate Number | [Solution](Solution/0287-find-the-duplicate-number.py) |
