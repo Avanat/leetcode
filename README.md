@@ -258,3 +258,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 284 | Peeking Iterator | [Solution](Solution/0284-peeking-iterator.py) |
 | 287 | Find the Duplicate Number | [Solution](Solution/0287-find-the-duplicate-number.py) |
 | 289 | Game of Life | [Solution](Solution/0289-game-of-life.py) |
+| 290 | Word Pattern | [Solution](Solution/0290-word-pattern.py) |
