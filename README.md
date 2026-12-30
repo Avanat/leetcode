@@ -260,3 +260,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 289 | Game of Life | [Solution](Solution/0289-game-of-life.py) |
 | 290 | Word Pattern | [Solution](Solution/0290-word-pattern.py) |
 | 292 | Nim Game | [Solution](Solution/0292-nim-game.py) |
+| 297 | Serialize and Deserialize Binary Tree | Hard | Tree, DFS, BFS, Design | [Solution](Solution/0297-serialize-and-deserialize-binary-tree.py) |
