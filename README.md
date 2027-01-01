@@ -262,3 +262,4 @@ My solutions to LeetCode problems, implemented in Python.
 | 292 | Nim Game | [Solution](Solution/0292-nim-game.py) |
 | 297 | Serialize and Deserialize Binary Tree | Hard | Tree, DFS, BFS, Design | [Solution](Solution/0297-serialize-and-deserialize-binary-tree.py) |
 | 299 | Bulls and Cows | Medium | Hash Table, String, Counting | [Solution](Solution/0299-bulls-and-cows.py) |
+| 300 | Longest Increasing Subsequence | Medium | Array, Binary Search, Dynamic Programming | [Solution](Solution/0300-longest-increasing-subsequence.py) |
